@@ -1,4 +1,4 @@
-# 🎧 Sine Sweep — Headphone EQ Tester
+# 🎧 SineSweep — Headphone EQ Tester
 
 ![SineSweep UI](SineSweep.png)
 
